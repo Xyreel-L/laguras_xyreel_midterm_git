@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  background-color: #f9f7f9;
+  color: #333;
+}
+
+h1 {
+  color: #934c86;
+  border-bottom: 2px solid #934c86;
+  padding-bottom: 8px;
+}
+
+p {
+  line-height: 1.6;
+  max-width: 600px;
+}
+
+h2 {
+  color: #934c86;
+}
+
+ul {
+  list-style-type: square;
+}
