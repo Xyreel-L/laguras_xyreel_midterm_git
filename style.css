@@ -3,6 +3,7 @@ body {
   margin: 40px;
   background-color: #f9f7f9;
   color: #333;
+  border-bottom: 2px solid #934c86;
 }
 
 h1 {
@@ -22,4 +23,9 @@ h2 {
 
 ul {
   list-style-type: square;
+}
+h2 + ul {
+  background-color: #eee6f5;
+  padding: 15px 25px;
+  border-radius: 8px;
 }
